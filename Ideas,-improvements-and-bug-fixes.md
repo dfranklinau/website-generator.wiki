@@ -6,11 +6,6 @@
   - the auto-generated heading IDs will **not** increment, e.g. `id="heading"`, `id="heading"`, `id="heading"`
 
 
-## Extensibility
-- [ ] make it possible to extend Handlebars
-  - e.g. registering custom helpers
-
-
 ## Features
 - [ ] support inline shortcodes wrapping across lines
   - examples include:
@@ -27,6 +22,10 @@
 - [ ] support dynamic menu creation
   - i.e. specify a section as part of a menu via front-matter
 - [ ] support menus having active states
+
+### Extensibility
+- [ ] make it possible to extend Handlebars
+  - e.g. registering custom helpers
 
 
 ## Quality-of-life
