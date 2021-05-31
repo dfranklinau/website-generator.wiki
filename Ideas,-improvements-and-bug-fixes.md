@@ -1,3 +1,11 @@
+## Bug fixes
+- [ ] optimise HTML indentation issues in `MarkdownParser`
+- [ ] improve the generated table of contents to handle with duplicate headings
+  - the table of content's anchors will not match the auto-generated IDs on duplicate headings
+  - the table of contents achors will increment, e.g. `#heading`, `#heading-1`, `#heading-2`
+  - the auto-generated heading IDs will **not** increment, e.g. `id="heading"`, `id="heading"`, `id="heading"`
+
+
 ## Extensibility
 - [ ] make it possible to extend Handlebars
   - e.g. registering custom helpers
@@ -19,14 +27,6 @@
 - [ ] support dynamic menu creation
   - i.e. specify a section as part of a menu via front-matter
 - [ ] support menus having active states
-
-
-## Fixes
-- [ ] optimise HTML indentation issues in `MarkdownParser`
-- [ ] improve the generated table of contents to handle with duplicate headings
-  - the table of content's anchors will not match the auto-generated IDs on duplicate headings
-  - the table of contents achors will increment, e.g. `#heading`, `#heading-1`, `#heading-2`
-  - the auto-generated heading IDs will **not** increment, e.g. `id="heading"`, `id="heading"`, `id="heading"`
 
 
 ## Quality-of-life
