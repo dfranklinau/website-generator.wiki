@@ -22,7 +22,7 @@
 
 
 ## Fixes
-- [ ] optimize HTML indentation issues in `MarkdownParser`
+- [ ] optimise HTML indentation issues in `MarkdownParser`
 - [ ] improve the generated table of contents to handle with duplicate headings
   - the table of content's anchors will not match the auto-generated IDs on duplicate headings
   - the table of contents achors will increment, e.g. `#heading`, `#heading-1`, `#heading-2`
