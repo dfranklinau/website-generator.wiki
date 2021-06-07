@@ -21,7 +21,6 @@
     ```
 - [ ] support dynamic menu creation
   - i.e. specify a section as part of a menu via front-matter
-- [ ] support menus having active states
 
 ### Extensibility
 - [ ] make it possible to extend Handlebars
