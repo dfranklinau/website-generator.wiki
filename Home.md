@@ -1,3 +1,3 @@
 ## Table of contents
 
-- [[Ideas and improvements|ideas-and-improvements]]
+- [[Ideas and improvements|ideas-improvements-and-bug-fixes]]
